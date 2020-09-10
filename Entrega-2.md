@@ -1,1 +1,1 @@
-Informe Gerencial
+[Informe Gerencial](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_2/Informe%20Gerencial%20entrega%202_LxEcoturismo.pdf)
