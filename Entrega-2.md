@@ -1,1 +1,1 @@
-Resumen entrega 2
+Informe Gerencial
