@@ -1,1 +1,1 @@
-Resumen entrega 1
+[Entrega 1](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega%201%20Proyecto%20final.pdf)
