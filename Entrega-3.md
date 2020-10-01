@@ -1,4 +1,5 @@
 * [Informe Gerencial](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/Informe%20Gerencial%20final_LxEcoturismo.pdf)
 * [StarFish](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/StarFish.png)
 * [Vistas](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/Vistas)
+* [Pruebas](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/Pruebas)
 * [Presentación](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/Entrega3.pptx)
