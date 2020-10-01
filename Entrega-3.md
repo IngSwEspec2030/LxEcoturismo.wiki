@@ -2,4 +2,5 @@
 * [StarFish](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/StarFish.png)
 * [Vistas](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/Vistas)
 * [Pruebas](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/Pruebas)
-* [Presentación](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/Entrega3.pptx)
+* [Actas de Reuniones](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/ActasReuniones)
+* [Presentación](https://github.com/IngSwEspec2030/LxEcoturismo/blob/master/Documentos/Entrega_3/Entrega_3.pptx)
